@@ -1,0 +1,25 @@
+package Day3;
+import java.util.Scanner;
+public class Luckynumber {
+	    public static void main(String[] args) {
+	        Scanner sc = new Scanner(System.in);
+	        int rollNumber = sc.nextInt();
+	        if (isAlmostLucky(rollNumber)) {
+	            System.out.println("YES");
+	        } else {
+	            System.out.println("NO");
+	        }
+	    }
+	    public static boolean isAlmostLucky(int number) {
+	        while (number > 0) {
+	            int digit = number % 10;
+	            if (digit != 4 && digit != 7) {
+	                return false;
+	            }
+	            number /= 10;
+	        }
+	        return true;
+	    }
+	}
+
+
